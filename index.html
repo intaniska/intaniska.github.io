@@ -16,21 +16,22 @@
 <link rel="canonical" href="https://intaniska.github.io/">
 <link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="gaya.css?v=2">
+<link rel="stylesheet" href="gaya.css?v=3">
 </head>
 <body>
 <a class="lewati" href="#isi">Langsung ke isi</a>
 
 <header class="atas">
   <div class="wadah atas-isi">
-    <a class="merek" href="#beranda">Portofolio 2027</a>
+    <a class="merek" href="./">Portofolio 2027</a>
     <button class="tombol-menu" aria-expanded="false" aria-controls="menu"><span class="garis" aria-hidden="true"></span><span class="sr">Menu</span></button>
     <nav id="menu" aria-label="Menu utama">
-      <a href="#tentang">Tentang</a>
-      <a href="#proyek">Proyek</a>
-      <a href="#organisasi">Organisasi</a>
-      <a href="#keahlian">Keahlian</a>
-      <a href="#kontak">Kontak</a>
+      <a href="./" class="aktif" aria-current="page">Beranda</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="proyek-jalan.html">Proyek</a>
+      <a href="organisasi.html">Organisasi</a>
+      <a href="keahlian.html">Keahlian</a>
+      <a href="kontak.html">Kontak</a>
     </nav>
   </div>
 </header>
@@ -45,132 +46,15 @@
     <ul class="tuts" aria-label="Minat">
       <li>Pengolahan data</li><li>Kecerdasan buatan (AI)</li><li>Sistem komunikasi</li><li>Pengolahan sinyal</li>
     </ul>
-    <a class="ajakan" href="#proyek">Lihat dunia saya lebih luas!</a>
+    <a class="ajakan" href="tentang.html">Lihat dunia saya lebih luas!</a>
   </div>
   <img class="komputer" src="assets/hero.webp" width="1300" height="720" alt="Komputer retro 3D bertuliskan Portfolio, dikelilingi tombol bergambar Wi-Fi, antena, dan AI">
 </section>
 
-<section id="tentang" class="tentang wadah" data-menu="tentang">
-  <div class="bingkai-foto"><img src="assets/foto.webp" width="535" height="715" alt="Foto Intan Mariska Arrofiq" loading="lazy"></div>
-  <div>
-    <h2>Tentang saya</h2>
-    <p>Saya mahasiswa Teknik Telekomunikasi PENS. Ketertarikan saya pada data berawal dari mata kuliah Statistika dan Probabilitas, saat pertama kali mengolah data dengan metode Support Vector Machine (SVM). Awalnya saya kewalahan, tetapi dari situ saya penasaran bagaimana data bisa menghasilkan sebuah keputusan.</p>
-    <p>Rasa penasaran itu berlanjut ke proyek bersama tim seperti mengenali kerusakan jalan dari foto dan kerusakan motor dari suaranya. Di ESPYRO, saya juga belajar mengurus dokumen dan berkomunikasi dengan banyak pihak. Kini saya ingin belajar menerapkan AI pada masalah nyata sebagai AI Engineer Intern.</p>
-    <div class="dua sekolah">
-      <div class="kartu"><p class="kecil-tebal">2024 – sekarang</p><h3>Politeknik Elektronika Negeri Surabaya</h3><p>Teknik Telekomunikasi</p></div>
-      <div class="kartu"><p class="kecil-tebal">2021 – 2024</p><h3>MAN Sidoarjo</h3><p>Jurusan IPA</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="proyek" class="proyek wadah" data-menu="proyek">
-  <h2>Proyek</h2>
-  <p class="pengantar">Enam proyek yang saya kerjakan selama kuliah, sebagian bersama tim. Klik kartunya untuk melihat proses dan hasilnya.</p>
-  <ol class="kisi-proyek">
-    <li><a class="kartu-proyek" href="proyek-jalan.html">
-      <img src="assets/kartu-jalan.webp" width="720" height="450" alt="" loading="lazy">
-      <span class="isi-kartu"><span class="nomor" aria-hidden="true">1</span><span class="judul-kartu">Kerusakan jalan dari foto</span><span class="ringkas">Kami melatih komputer mengenali tujuh jenis kerusakan jalan, mulai dari retak sampai lubang.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
-    </a></li>
-    <li><a class="kartu-proyek" href="proyek-motor.html">
-      <img src="assets/kartu-motor.webp" width="720" height="450" alt="" loading="lazy">
-      <span class="isi-kartu"><span class="nomor" aria-hidden="true">2</span><span class="judul-kartu">Kerusakan motor dari suara</span><span class="ringkas">Kami melatih komputer menebak kerusakan motor matic dari rekaman suaranya.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
-    </a></li>
-    <li><a class="kartu-proyek" href="proyek-radio.html">
-      <img src="assets/kartu-radio.webp" width="720" height="450" alt="" loading="lazy">
-      <span class="isi-kartu"><span class="nomor" aria-hidden="true">3</span><span class="judul-kartu">BPSK, QPSK, dan radio FM</span><span class="ringkas">Kami membandingkan dua cara mengirim data lewat sinyal, lalu merancang penerima radio FM.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
-    </a></li>
-    <li><a class="kartu-proyek" href="proyek-satelit.html">
-      <img src="assets/kartu-satelit.webp" width="720" height="450" alt="" loading="lazy">
-      <span class="isi-kartu"><span class="nomor" aria-hidden="true">4</span><span class="judul-kartu">Kanal satelit LEO</span><span class="ringkas">Kami membuat tiruan perjalanan sinyal satelit orbit rendah, lengkap dengan gangguannya.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
-    </a></li>
-    <li><a class="kartu-proyek" href="proyek-jaringan.html">
-      <img src="assets/kartu-jaringan.webp" width="720" height="450" alt="" loading="lazy">
-      <span class="isi-kartu"><span class="nomor" aria-hidden="true">5</span><span class="judul-kartu">Jaringan dengan jalur cadangan</span><span class="ringkas">Saya merancang jaringan yang tetap berjalan saat switch atau router dimatikan.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
-    </a></li>
-    <li><a class="kartu-proyek" href="proyek-lte.html">
-      <img src="assets/kartu-lte.webp" width="720" height="450" alt="" loading="lazy">
-      <span class="isi-kartu"><span class="nomor" aria-hidden="true">6</span><span class="judul-kartu">Jaringan LTE Kota Pontianak</span><span class="ringkas">Saya merancang jaringan LTE untuk satu kota, lalu mengujinya lewat simulasi.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
-    </a></li>
-  </ol>
-</section>
-
-<div id="organisasi" data-menu="organisasi">
-<section class="proyek wadah">
-  <p class="label">Tim Riset Robot Terbang · 2024 – 2026</p>
-  <h2>ESPYRO PENS</h2>
-  <div class="dua lebar-kiri">
-    <div class="map besar"><span class="tab">2024 – 2026</span><div class="muka">
-      <p>ESPYRO (EEPIS Spy Aeroplane Robot) adalah tim robot terbang PENS yang mengikuti Kontes Robot Terbang Indonesia (KRTI).</p>
-      <h3>Yang saya kerjakan di divisi nonteknis</h3>
-      <ul><li>Mendokumentasikan kegiatan tim</li><li>Menyiapkan dokumen dan administrasi</li><li>Membantu pengelolaan keuangan</li><li>Berkomunikasi dengan pihak luar dan calon sponsor</li></ul>
-    </div></div>
-    <div>
-      <h3 class="judul-hasil tanpa-atas">Prestasi tim</h3>
-      <div class="kartu juara"><button class="gambar" type="button"><img src="assets/tim-2025.webp" width="739" height="464" loading="lazy" alt="Foto tim ESPYRO di KRTI 2025"></button><p><b>Juara Harapan II</b>Fixed Wing, KRTI 2025</p></div>
-      <div class="kartu juara"><button class="gambar" type="button"><img src="assets/tim-2026.webp" width="1100" height="690" loading="lazy" alt="Foto tim ESPYRO di KRTI 2026"></button><p><b>Juara Harapan II</b>LELA, KRTI 2026</p></div>
-      <p class="catatan">Diraih bersama tim ESPYRO di Kontes Robot Terbang Indonesia.</p>
-    </div>
-  </div>
-</section>
-
-<section class="proyek wadah">
-  <p class="label">Kepanitiaan, pelatihan, dan kegiatan sosial</p>
-  <h2>Pengalaman lainnya</h2>
-  <div class="rak">
-    <div class="map"><span class="tab">2026</span><div class="muka"><h3>Panitia SYNC HIMA Telkom</h3><h4>Divisi Kesekretariatan</h4><p>Bersama tim, mengurus proposal kegiatan, surat menyurat, notulen, rekap absensi, dan laporan pertanggungjawaban.</p></div></div>
-    <div class="map"><span class="tab">2023 – 2025</span><div class="muka"><h3>Master of Ceremony</h3><p>Open Talk HIMA TELKOM<br>Bersih Desa Sawotratap<br>Pelatihan Siaga Bencana Alam</p></div></div>
-    <div class="map"><span class="tab">2024 – 2025</span><div class="muka"><h3>Pelatihan LKMM</h3><h4>Latihan Keterampilan Manajemen Mahasiswa</h4><p>LKMM Pra TD 2024<br>LKMM TD 2025</p></div></div>
-    <div class="map"><span class="tab">2021 – 2023</span><div class="muka"><h3>OSIS MAN Sidoarjo</h3><h4>Bidang TIK</h4><p>Membuat video dengan lebih dari 200.000 penayangan<br>Mengelola situs web OSIS</p></div></div>
-    <div class="map"><span class="tab">2023 – kini</span><div class="muka"><h3>Karang Taruna</h3><p>Mengurus logistik acara desa<br>Mengoordinasikan kegiatan warga</p></div></div>
-  </div>
-</section>
-
-<section id="desain" class="proyek wadah">
-  <p class="label">Konten media sosial ESPYRO PENS</p>
-  <h2>Desain yang saya buat</h2>
-  <p>Mulai dari tampilan feed sampai ucapan untuk tim lain di PENS. Desain lainnya ada di Google Drive.</p>
-  <div class="desain">
-    <figure><button class="gambar" type="button"><img src="assets/desain-feed.webp" width="800" height="1059" loading="lazy" alt="Desain feed Instagram rangkaian konten KRTI 2025"></button><figcaption><b>Feed Instagram</b>Rangkaian konten KRTI 2025</figcaption></figure>
-    <figure><button class="gambar" type="button"><img src="assets/desain-penship.webp" width="640" height="1138" loading="lazy" alt="Desain story dukungan untuk tim PENSHIP"></button><figcaption><b>Story Instagram</b>Tim PENSHIP, Des 2025</figcaption></figure>
-    <figure><button class="gambar" type="button"><img src="assets/desain-elviro.webp" width="640" height="1138" loading="lazy" alt="Desain story ucapan selamat untuk tim ELVIRO"></button><figcaption><b>Story Instagram</b>ELVIRO, KMHE 2026</figcaption></figure>
-  </div>
-  <a class="ajakan" href="https://drive.google.com/drive/folders/1tByrVj_tufQBLBw6m9xmf9xyPhmGmlP7" target="_blank" rel="noopener">Lihat desain lainnya di Google Drive</a>
-</section>
-</div>
-
-<section id="keahlian" class="proyek wadah" data-menu="keahlian">
-  <p class="label">Ada yang sudah akrab, ada yang masih saya pelajari</p>
-  <h2>Keahlian</h2>
-  <dl class="ahli">
-    <div><dt>Pemrograman</dt><dd><ul class="tuts"><li class="utama">Python</li><li>C</li><li>C++</li><li>Java</li></ul></dd></div>
-    <div><dt>Data, sinyal, dan simulasi</dt><dd><ul class="tuts"><li class="utama">Google Colab</li><li>Atoll</li><li>GNU Radio</li><li>MATLAB</li><li>Multisim</li><li>Proteus</li></ul></dd></div>
-    <div><dt>Jaringan dan perangkat</dt><dd><ul class="tuts"><li class="utama">Cisco Packet Tracer</li><li>Wokwi</li></ul></dd></div>
-    <div><dt>Dokumen dan desain</dt><dd><ul class="tuts"><li class="utama">Microsoft Office</li><li>Google Workspace</li><li>Canva</li><li>CapCut</li></ul></dd></div>
-    <div><dt>Bahasa</dt><dd><ul class="tuts"><li class="utama">Indonesia</li><li>Jawa</li><li>Inggris (menengah)</li><li>Korea (dasar)</li><li>Mandarin (dasar)</li></ul></dd></div>
-  </dl>
-</section>
-
-<section id="kontak" class="proyek wadah" data-menu="kontak">
-  <p class="label">Kontak</p>
-  <h2>Mari terhubung</h2>
-  <div class="dua kontak">
-    <div>
-      <p>Terima kasih sudah membaca portofolio saya. Saya senang jika bisa berdiskusi lebih lanjut.</p>
-      <ul class="saluran">
-        <li><a class="kartu" href="https://www.instagram.com/intaniska_/" target="_blank" rel="noopener"><img src="assets/instagram.webp" width="200" height="209" alt="" loading="lazy"><span><small>Instagram</small>@intaniska_</span></a></li>
-        <li><a class="kartu" href="https://www.linkedin.com/in/intanmariska" target="_blank" rel="noopener"><img src="assets/linkedin.webp" width="200" height="209" alt="" loading="lazy"><span><small>LinkedIn</small>Intan Mariska A</span></a></li>
-        <li><a class="kartu" href="mailto:intaniska.jobs@gmail.com"><img src="assets/email.webp" width="200" height="209" alt="" loading="lazy"><span><small>Email</small>intaniska.jobs@gmail.com</span></a></li>
-        <li><a class="kartu" href="https://wa.me/62895628052831" target="_blank" rel="noopener"><img src="assets/whatsapp.webp" width="200" height="209" alt="" loading="lazy"><span><small>WhatsApp</small>0895-6280-52831</span></a></li>
-      </ul>
-    </div>
-    <img class="terhubung" src="assets/terhubung.webp" width="1300" height="720" loading="lazy" alt="Ilustrasi 3D dua colokan yang akan tersambung, bertuliskan Let's Connect">
-  </div>
-</section>
 </main>
 
-<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="#beranda">Kembali ke atas</a></footer>
+<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="kontak.html">Hubungi saya</a></footer>
 
-<dialog class="besar-gambar" aria-label="Gambar diperbesar"><div class="gulir"><img alt=""></div><button type="button" class="tutup">Tutup</button></dialog>
-<script src="skrip.js"></script>
+<script src="skrip.js?v=3"></script>
 </body>
 </html>
