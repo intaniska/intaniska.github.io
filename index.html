@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intan Mariska Arrofiq | Portofolio</title>
+<meta name="description" content="Portofolio Intan Mariska Arrofiq, mahasiswa Teknik Telekomunikasi PENS. Proyek AI, pengolahan sinyal, jaringan, organisasi, dan desain.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eff7ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Intan Mariska Arrofiq | Portofolio">
+<meta property="og:description" content="Proyek AI, pengolahan sinyal, jaringan, organisasi, dan desain.">
+<meta property="og:url" content="https://intaniska.github.io/">
+<meta property="og:image" content="https://intaniska.github.io/assets/pratinjau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://intaniska.github.io/">
+<link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<header class="atas">
+  <div class="wadah atas-isi">
+    <a class="merek" href="#beranda">Portofolio 2027</a>
+    <button class="tombol-menu" aria-expanded="false" aria-controls="menu"><span class="garis" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#organisasi">Organisasi</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main id="isi">
+
+<section id="beranda" class="beranda wadah">
+  <div>
+    <p class="halo">Halo, saya</p>
+    <h1>Intan Mariska Arrofiq</h1>
+    <p class="peran">Mahasiswa Teknik Telekomunikasi PENS</p>
+    <ul class="tuts" aria-label="Minat">
+      <li>Pengolahan data</li><li>Kecerdasan buatan (AI)</li><li>Sistem komunikasi</li><li>Pengolahan sinyal</li>
+    </ul>
+    <a class="ajakan" href="#proyek">Lihat dunia saya lebih luas!</a>
+  </div>
+  <img class="komputer" src="assets/hero.webp" width="1300" height="720" alt="Komputer retro 3D bertuliskan Portfolio, dikelilingi tombol bergambar Wi-Fi, antena, dan AI">
+</section>
+
+<section id="tentang" class="tentang wadah" data-menu="tentang">
+  <div class="bingkai-foto"><img src="assets/foto.webp" width="535" height="715" alt="Foto Intan Mariska Arrofiq" loading="lazy"></div>
+  <div>
+    <h2>Tentang saya</h2>
+    <p>Saya mahasiswa Teknik Telekomunikasi PENS. Ketertarikan saya pada data berawal dari mata kuliah Statistika dan Probabilitas, saat pertama kali mengolah data dengan metode Support Vector Machine (SVM). Awalnya saya kewalahan, tetapi dari situ saya penasaran bagaimana data bisa menghasilkan sebuah keputusan.</p>
+    <p>Rasa penasaran itu berlanjut ke proyek bersama tim seperti mengenali kerusakan jalan dari foto dan kerusakan motor dari suaranya. Di ESPYRO, saya juga belajar mengurus dokumen dan berkomunikasi dengan banyak pihak. Kini saya ingin belajar menerapkan AI pada masalah nyata sebagai AI Engineer Intern.</p>
+    <div class="dua sekolah">
+      <div class="kartu"><p class="kecil-tebal">2024 – sekarang</p><h3>Politeknik Elektronika Negeri Surabaya</h3><p>Teknik Telekomunikasi</p></div>
+      <div class="kartu"><p class="kecil-tebal">2021 – 2024</p><h3>MAN Sidoarjo</h3><p>Jurusan IPA</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="proyek" data-menu="proyek">
+
+<nav class="daftar-proyek wadah" aria-label="Daftar proyek">
+  <h2>Proyek</h2>
+  <ol>
+    <li><a href="#jalan">Kerusakan jalan dari foto</a></li>
+    <li><a href="#motor">Kerusakan motor dari suara</a></li>
+    <li><a href="#radio">BPSK, QPSK, dan radio FM</a></li>
+    <li><a href="#satelit">Kanal satelit LEO</a></li>
+    <li><a href="#jaringan">Jaringan dengan jalur cadangan</a></li>
+    <li><a href="#lte">Jaringan LTE Kota Pontianak</a></li>
+  </ol>
+</nav>
+
+<article id="jalan" class="proyek wadah">
+  <p class="label">Proyek 1 · Kelompok · Aplikasi Pengolahan Sinyal · 2026</p>
+  <h2>Deteksi kerusakan jalan dengan YOLOv8s</h2>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Kamera di jalan menghasilkan ribuan foto. Lewat proyek ini, kami melatih komputer mengenali tujuh jenis kerusakan jalan dari foto tersebut, mulai dari retak sampai lubang.</p>
+      <p>Kami juga menguji tujuh skenario pengolahan citra untuk mencari tahu mana yang paling membantu model mengenali kerusakan.</p>
+      <dl class="angka">
+        <div><dt>gambar yang diolah</dt><dd>7.869</dd></div>
+        <div><dt>model YOLOv8s yang dilatih</dt><dd>34</dd></div>
+        <div><dt>jenis kerusakan jalan</dt><dd>7</dd></div>
+      </dl>
+      <h3>Yang digunakan</h3>
+      <ul class="pil"><li>Python</li><li>YOLOv8s</li><li>Google Colab</li><li>CNN</li></ul>
+    </div>
+    <figure><button class="gambar" type="button"><img src="assets/kelas-jalan.webp" width="1500" height="1037" loading="lazy" alt="Contoh foto tujuh kelas kerusakan: retak memanjang, retak melintang, retak kulit buaya, pothole, sambungan jalan, butiran halus, dan retak sambungan"></button>
+      <figcaption>Tujuh kelas kerusakan dari dataset RDD2018 dan ATTAIN</figcaption></figure>
+  </div>
+
+  <h3 class="judul-hasil">Hasilnya: komputer bisa mengenali jalan rusak</h3>
+  <ol class="langkah">
+    <li class="kartu"><h4>Kumpulkan foto</h4><p>7.869 foto jalan, dengan 13.942 kerusakan yang sudah ditandai.</p></li>
+    <li class="kartu"><h4>Jernihkan foto</h4><p>Bintik dikurangi, warna disederhanakan, kontras diratakan.</p></li>
+    <li class="kartu"><h4>Latih komputer</h4><p>Model YOLOv8s belajar menandai letak dan jenis kerusakannya.</p></li>
+  </ol>
+  <div class="dua">
+    <figure>
+      <div class="banding" style="--p:50%">
+        <img src="assets/jalan-sesudah.webp" width="654" height="603" loading="lazy" alt="Foto yang sudah diolah: tidak ada tanda yang salah">
+        <img class="sebelum" src="assets/jalan-sebelum.webp" width="654" height="603" loading="lazy" alt="Foto asli: bayangan di jalan basah ditandai kotak merah sebagai lubang">
+        <span class="tanda kiri" aria-hidden="true">Foto asli</span><span class="tanda kanan" aria-hidden="true">Setelah diolah</span>
+        <span class="pegangan" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan foto asli dan foto yang sudah diolah">
+      </div>
+      <figcaption>Geser garisnya. Di foto asli, bayangan dikira lubang. Setelah diolah, tidak salah lagi.</figcaption>
+    </figure>
+    <div class="kartu arti">
+      <h4>Apa artinya?</h4>
+      <p>Dari satu foto jalan, komputer bisa menunjukkan letak dan jenis kerusakannya. Kalau fotonya dijernihkan dulu, tebakannya sedikit lebih tepat.</p>
+      <dl class="angka polos">
+        <div><dt>nilai rata-rata model terbaik, naik dari 70,51% saat foto belum diolah</dt><dd>72,27%</dd></div>
+        <div><dt>bayangan yang salah dikira lubang setelah kontras foto diratakan</dt><dd>0</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<article id="motor" class="proyek wadah">
+  <p class="label">Proyek 2 · Kelompok · Aplikasi Pengolahan Sinyal · 2026</p>
+  <h2>Mengenali kerusakan motor dari suaranya</h2>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Mekanik berpengalaman sering bisa menebak kerusakan motor hanya dari suaranya. Di proyek ini, komputer yang dilatih melakukannya.</p>
+      <p>Rekaman suara motor matic Honda dibersihkan dari bagian yang terlalu pelan, dipotong per detik, lalu dipelajari model CNN 1D.</p>
+      <dl class="angka">
+        <div><dt>rekaman suara motor</dt><dd>50</dd></div>
+        <div><dt>percobaan dibandingkan</dt><dd>17</dd></div>
+        <div><dt>akurasi terbaik (STFT)</dt><dd>98,62%</dd></div>
+      </dl>
+      <h3>Yang digunakan</h3>
+      <ul class="pil"><li>Python</li><li>CNN 1D</li><li>STFT</li><li>Wavelet</li></ul>
+    </div>
+    <div class="kartu">
+      <table class="suara">
+        <caption class="sr">Suara tiap kondisi motor dan jumlah tebakan yang benar</caption>
+        <thead><tr><th scope="col" colspan="2">Suara tiap kondisi motor</th><th scope="col">Ditebak benar</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Normal</th><td><img src="assets/w-normal.webp" width="900" height="80" alt="" loading="lazy"></td><td>148 / 155</td></tr>
+          <tr><th scope="row">Oli</th><td><img src="assets/w-oli.webp" width="900" height="80" alt="" loading="lazy"></td><td>236 / 237</td></tr>
+          <tr><th scope="row">Vanbelt</th><td><img src="assets/w-vanbelt.webp" width="900" height="80" alt="" loading="lazy"></td><td>69 / 69</td></tr>
+          <tr><th scope="row">Piston</th><td><img src="assets/w-piston.webp" width="900" height="80" alt="" loading="lazy"></td><td>47 / 47</td></tr>
+          <tr><th scope="row">Busi</th><td><img src="assets/w-busi.webp" width="900" height="80" alt="" loading="lazy"></td><td>72 / 72</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</article>
+
+<article id="radio" class="proyek wadah">
+  <p class="label">Proyek 3 · Kelompok · Sistem Komunikasi Radio &amp; Satelit · 2026</p>
+  <h2>Simulasi BPSK dan QPSK serta penerima radio FM</h2>
+  <div class="dua lebar-kiri">
+    <div>
+      <figure><button class="gambar" type="button"><img src="assets/bpsk-qpsk.webp" width="1500" height="524" loading="lazy" alt="Titik sinyal BPSK dan QPSK pada empat tingkat noise"></button>
+        <figcaption>Titik sinyal makin menyebar ketika noise dinaikkan</figcaption></figure>
+      <h3>Simulasi digital</h3>
+      <p>Membandingkan BPSK dan QPSK, dua cara mengirim data lewat sinyal. BPSK membawa 1 bit per simbol, QPSK 2 bit. Hasilnya, QPSK mengirim lebih banyak data, tetapi lebih mudah salah saat noise bertambah.</p>
+      <dl class="angka dua-angka">
+        <div><dt>error BPSK (teori 7,87%)</dt><dd>7,68%</dd></div>
+        <div><dt>error QPSK (teori 15,87%)</dt><dd>15,8%</dd></div>
+      </dl>
+    </div>
+    <div>
+      <figure><button class="gambar" type="button"><img src="assets/radio-fm.webp" width="1400" height="1126" loading="lazy" alt="Tampilan penerima FM di GNU Radio dengan spektrum sinyal"></button>
+        <figcaption>Penerima FM saat menangkap siaran radio</figcaption></figure>
+      <h3>Penerima FM</h3>
+      <p>Merancang penerima radio dengan RTL-SDR dan mencobanya pada tiga stasiun di Surabaya.</p>
+    </div>
+  </div>
+</article>
+
+<article id="satelit" class="proyek wadah">
+  <p class="label">Proyek 4 · Sistem Komunikasi Radio &amp; Satelit · 2026</p>
+  <h2>Simulasi kanal satelit orbit rendah (LEO)</h2>
+  <div class="dua">
+    <div>
+      <figure><button class="gambar" type="button"><img src="assets/satelit.webp" width="1500" height="676" loading="lazy" alt="Sinyal dan citra yang diterima pada sudut 90, 15, dan 5 derajat"></button>
+        <figcaption>Citra yang diterima pada tiga sudut satelit</figcaption></figure>
+      <div class="kartu">
+        <h4>Kualitas sinyal, Eb/N0 dalam dB</h4>
+        <ol class="batang" aria-label="Kualitas sinyal menurut sudut elevasi satelit">
+          <li style="--t:18.4"><b>18,4</b><i></i><span>90°</span></li>
+          <li style="--t:15.9"><b>15,9</b><i></i><span>45°</span></li>
+          <li style="--t:13.8"><b>13,8</b><i></i><span>30°</span></li>
+          <li style="--t:11.7"><b>11,7</b><i></i><span>20°</span></li>
+          <li style="--t:9.1"><b>9,1</b><i></i><span>10°</span></li>
+          <li style="--t:7.7"><b>7,7</b><i></i><span>5°</span></li>
+        </ol>
+        <p class="sumbu">Sudut elevasi satelit</p>
+      </div>
+    </div>
+    <div>
+      <p>Sinyal satelit orbit rendah harus menempuh jarak jauh sambil satelitnya terus bergerak. Kelompok kami membuat tiruan perjalanan sinyal itu di GNU Radio, lengkap dengan gangguannya: pergeseran Doppler, fading, selisih clock, dan noise.</p>
+      <p><strong>Bagian saya:</strong> mengerjakan noise AWGN.</p>
+      <p>Hasilnya mendekati teori. Makin rendah posisi satelit di langit, makin rusak citra yang diterima.</p>
+      <dl class="angka">
+        <div><dt>rentang Doppler</dt><dd>±3 kHz</dd></div>
+        <div><dt>fade margin (teori 5,26)</dt><dd>5,16 dB</dd></div>
+        <div><dt>galat clock</dt><dd>≤ 0,1 ppm</dd></div>
+      </dl>
+      <h3>Yang digunakan</h3>
+      <ul class="pil"><li>GNU Radio</li><li>Python</li><li>QPSK</li></ul>
+    </div>
+  </div>
+</article>
+
+<article id="jaringan" class="proyek wadah">
+  <p class="label">Proyek 5 · Individu · Jaringan Komputer · 2026</p>
+  <h2>Jaringan yang tetap hidup saat perangkat mati</h2>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Dengan Cisco Packet Tracer saya merancang jaringan dengan jalur cadangan di setiap lapisan, lalu mematikan switch utama dan router satu per satu untuk melihat akibatnya.</p>
+      <p><strong>Hasilnya:</strong> komunikasi tetap berjalan lewat jalur lain. Uji ping antarjaringan setelah BGP dipasang juga tidak kehilangan paket (0% loss).</p>
+      <figure><button class="gambar" type="button"><img src="assets/web-server.webp" width="866" height="384" loading="lazy" alt="Halaman web server di dalam jaringan, dibuka dari salah satu komputer"></button>
+        <figcaption>Web server di dalam jaringan</figcaption></figure>
+    </div>
+    <div>
+      <figure><button class="gambar" type="button"><img src="assets/topologi.webp" width="1500" height="742" loading="lazy" alt="Topologi jaringan dengan dua switch utama, dua router, server, dan komputer"></button>
+        <figcaption>Topologi dengan dua switch utama dan dua router</figcaption></figure>
+      <ul class="tiga">
+        <li class="kartu"><h4>HSRP &amp; STP</h4><p>gateway dan jalur cadangan</p></li>
+        <li class="kartu"><h4>OSPF &amp; BGP</h4><p>pemilihan rute otomatis</p></li>
+        <li class="kartu"><h4>VLAN</h4><p>pembagian jaringan</p></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<article id="lte" class="proyek wadah">
+  <p class="label">Proyek 6 · Individu · Sistem Komunikasi Seluler · 2026</p>
+  <h2>Simulasi rancangan jaringan LTE Kota Pontianak</h2>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Proyek ini adalah rancangan yang diuji lewat simulasi. Saya menghitung link budget, yaitu seberapa besar sinyal boleh melemah di perjalanan, lalu mengujinya di Atoll.</p>
+      <p><strong>Hasilnya:</strong> satu menara menjangkau 1,05 km, sehingga Pontianak diperkirakan butuh 56 menara. Hasil simulasi di Atoll juga sama.</p>
+      <dl class="angka">
+        <div><dt>dB, batas sinyal melemah</dt><dd>134,46</dd></div>
+        <div><dt>jangkauan satu menara</dt><dd>1,05 km</dd></div>
+        <div><dt>perkiraan jumlah menara</dt><dd>56</dd></div>
+      </dl>
+      <h3>Yang digunakan</h3>
+      <ul class="pil"><li>Atoll</li><li>Cost-Hata</li><li>LTE 1800 MHz</li></ul>
+    </div>
+    <div>
+      <div class="peta">
+        <figure><button class="gambar" type="button"><img src="assets/lte-awal.webp" width="1100" height="835" loading="lazy" alt="Peta sinyal rancangan awal dengan 19 menara"></button>
+          <figcaption><b>Rancangan awal</b>19 menara, jaraknya belum dihitung<strong class="abu">30,2%</strong>area dengan sinyal sesuai target</figcaption></figure>
+        <figure><button class="gambar" type="button"><img src="assets/lte-link-budget.webp" width="1100" height="844" loading="lazy" alt="Peta sinyal rancangan dengan link budget, 56 menara"></button>
+          <figcaption><b>Rancangan dengan link budget</b>56 menara, hasil link budget<strong>87,8%</strong>area dengan sinyal sesuai target</figcaption></figure>
+      </div>
+      <p class="catatan">Hasil simulasi Atoll. Hijau muda dan kuning = sinyal kuat. Biru = sinyal lemah.</p>
+    </div>
+  </div>
+</article>
+</div>
+
+<div id="organisasi" data-menu="organisasi">
+<section class="proyek wadah">
+  <p class="label">Tim Riset Robot Terbang · 2024 – 2026</p>
+  <h2>ESPYRO PENS</h2>
+  <div class="dua lebar-kiri">
+    <div class="map besar"><span class="tab">2024 – 2026</span><div class="muka">
+      <p>ESPYRO (EEPIS Spy Aeroplane Robot) adalah tim robot terbang PENS yang mengikuti Kontes Robot Terbang Indonesia (KRTI).</p>
+      <h3>Yang saya kerjakan di divisi nonteknis</h3>
+      <ul><li>Mendokumentasikan kegiatan tim</li><li>Menyiapkan dokumen dan administrasi</li><li>Membantu pengelolaan keuangan</li><li>Berkomunikasi dengan pihak luar dan calon sponsor</li></ul>
+    </div></div>
+    <div>
+      <h3 class="judul-hasil tanpa-atas">Prestasi tim</h3>
+      <div class="kartu juara"><button class="gambar" type="button"><img src="assets/tim-2025.webp" width="739" height="464" loading="lazy" alt="Foto tim ESPYRO di KRTI 2025"></button><p><b>Juara Harapan II</b>Fixed Wing, KRTI 2025</p></div>
+      <div class="kartu juara"><button class="gambar" type="button"><img src="assets/tim-2026.webp" width="1100" height="690" loading="lazy" alt="Foto tim ESPYRO di KRTI 2026"></button><p><b>Juara Harapan II</b>LELA, KRTI 2026</p></div>
+      <p class="catatan">Diraih bersama tim ESPYRO di Kontes Robot Terbang Indonesia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="proyek wadah">
+  <p class="label">Kepanitiaan, pelatihan, dan kegiatan sosial</p>
+  <h2>Pengalaman lainnya</h2>
+  <div class="rak">
+    <div class="map"><span class="tab">2026</span><div class="muka"><h3>Panitia SYNC HIMA Telkom</h3><h4>Divisi Kesekretariatan</h4><p>Bersama tim, mengurus proposal kegiatan, surat menyurat, notulen, rekap absensi, dan laporan pertanggungjawaban.</p></div></div>
+    <div class="map"><span class="tab">2023 – 2025</span><div class="muka"><h3>Master of Ceremony</h3><p>Open Talk HIMA TELKOM<br>Bersih Desa Sawotratap<br>Pelatihan Siaga Bencana Alam</p></div></div>
+    <div class="map"><span class="tab">2024 – 2025</span><div class="muka"><h3>Pelatihan LKMM</h3><h4>Latihan Keterampilan Manajemen Mahasiswa</h4><p>LKMM Pra TD 2024<br>LKMM TD 2025</p></div></div>
+    <div class="map"><span class="tab">2021 – 2023</span><div class="muka"><h3>OSIS MAN Sidoarjo</h3><h4>Bidang TIK</h4><p>Membuat video dengan lebih dari 200.000 penayangan<br>Mengelola situs web OSIS</p></div></div>
+    <div class="map"><span class="tab">2023 – kini</span><div class="muka"><h3>Karang Taruna</h3><p>Mengurus logistik acara desa<br>Mengoordinasikan kegiatan warga</p></div></div>
+  </div>
+</section>
+
+<section id="desain" class="proyek wadah">
+  <p class="label">Konten media sosial ESPYRO PENS</p>
+  <h2>Desain yang saya buat</h2>
+  <p>Mulai dari tampilan feed sampai ucapan untuk tim lain di PENS. Desain lainnya ada di Google Drive.</p>
+  <div class="desain">
+    <figure><button class="gambar" type="button"><img src="assets/desain-feed.webp" width="800" height="1059" loading="lazy" alt="Desain feed Instagram rangkaian konten KRTI 2025"></button><figcaption><b>Feed Instagram</b>Rangkaian konten KRTI 2025</figcaption></figure>
+    <figure><button class="gambar" type="button"><img src="assets/desain-penship.webp" width="640" height="1138" loading="lazy" alt="Desain story dukungan untuk tim PENSHIP"></button><figcaption><b>Story Instagram</b>Tim PENSHIP, Des 2025</figcaption></figure>
+    <figure><button class="gambar" type="button"><img src="assets/desain-elviro.webp" width="640" height="1138" loading="lazy" alt="Desain story ucapan selamat untuk tim ELVIRO"></button><figcaption><b>Story Instagram</b>ELVIRO, KMHE 2026</figcaption></figure>
+  </div>
+  <a class="ajakan" href="https://drive.google.com/drive/folders/1tByrVj_tufQBLBw6m9xmf9xyPhmGmlP7" target="_blank" rel="noopener">Lihat desain lainnya di Google Drive</a>
+</section>
+</div>
+
+<section id="keahlian" class="proyek wadah" data-menu="keahlian">
+  <p class="label">Ada yang sudah akrab, ada yang masih saya pelajari</p>
+  <h2>Keahlian</h2>
+  <dl class="ahli">
+    <div><dt>Pemrograman</dt><dd><ul class="tuts"><li class="utama">Python</li><li>C</li><li>C++</li><li>Java</li></ul></dd></div>
+    <div><dt>Data, sinyal, dan simulasi</dt><dd><ul class="tuts"><li class="utama">Google Colab</li><li>Atoll</li><li>GNU Radio</li><li>MATLAB</li><li>Multisim</li><li>Proteus</li></ul></dd></div>
+    <div><dt>Jaringan dan perangkat</dt><dd><ul class="tuts"><li class="utama">Cisco Packet Tracer</li><li>Wokwi</li></ul></dd></div>
+    <div><dt>Dokumen dan desain</dt><dd><ul class="tuts"><li class="utama">Microsoft Office</li><li>Google Workspace</li><li>Canva</li><li>CapCut</li></ul></dd></div>
+    <div><dt>Bahasa</dt><dd><ul class="tuts"><li class="utama">Indonesia</li><li>Jawa</li><li>Inggris (menengah)</li><li>Korea (dasar)</li><li>Mandarin (dasar)</li></ul></dd></div>
+  </dl>
+</section>
+
+<section id="kontak" class="proyek wadah" data-menu="kontak">
+  <p class="label">Kontak</p>
+  <h2>Mari terhubung</h2>
+  <div class="dua kontak">
+    <div>
+      <p>Terima kasih sudah membaca portofolio saya. Saya senang jika bisa berdiskusi lebih lanjut.</p>
+      <ul class="saluran">
+        <li><a class="kartu" href="https://www.instagram.com/intaniska_/" target="_blank" rel="noopener"><img src="assets/instagram.webp" width="200" height="209" alt="" loading="lazy"><span><small>Instagram</small>@intaniska_</span></a></li>
+        <li><a class="kartu" href="https://www.linkedin.com/in/intanmariska" target="_blank" rel="noopener"><img src="assets/linkedin.webp" width="200" height="209" alt="" loading="lazy"><span><small>LinkedIn</small>Intan Mariska A</span></a></li>
+        <li><a class="kartu" href="mailto:intaniska.jobs@gmail.com"><img src="assets/email.webp" width="200" height="209" alt="" loading="lazy"><span><small>Email</small>intaniska.jobs@gmail.com</span></a></li>
+        <li><a class="kartu" href="https://wa.me/62895628052831" target="_blank" rel="noopener"><img src="assets/whatsapp.webp" width="200" height="209" alt="" loading="lazy"><span><small>WhatsApp</small>0895-6280-52831</span></a></li>
+      </ul>
+    </div>
+    <img class="terhubung" src="assets/terhubung.webp" width="1300" height="720" loading="lazy" alt="Ilustrasi 3D dua colokan yang akan tersambung, bertuliskan Let's Connect">
+  </div>
+</section>
+</main>
+
+<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="#beranda">Kembali ke atas</a></footer>
+
+<dialog class="besar-gambar" aria-label="Gambar diperbesar"><div class="gulir"><img alt=""></div><button type="button" class="tutup">Tutup</button></dialog>
+<script src="skrip.js"></script>
+</body>
+</html>
