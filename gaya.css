@@ -151,13 +151,13 @@ figure+.kartu{margin-top:20px}
 .peta .abu{color:var(--isi)}
 
 /* pindah halaman */
-.pindah{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding-bottom:56px}
-.pindah a{display:block;background:#fff;border:1px solid var(--garis);border-radius:20px;padding:16px 22px;text-decoration:none;font-weight:700;font-size:1.1rem;line-height:1.35;color:var(--judul);transition:border-color .15s,transform .15s}
-.pindah a:hover{border-color:#7fc0f2;transform:translateY(-2px)}
-.pindah small{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--aksen);margin-bottom:4px}
-.mundur small::before,.maju small::after{content:"";flex:none;width:9px;height:9px;border:solid currentColor;border-width:0 0 2.5px 2.5px;rotate:45deg}
-.maju small::after{rotate:-135deg}
-.maju{text-align:right}.maju small{justify-content:flex-end}
+.pindah{display:flex;justify-content:center;gap:16px;padding-block:8px 64px}
+.pindah a{display:flex;align-items:center;justify-content:center;gap:12px;width:190px;height:52px;border-radius:99px;border:1px solid #a9d3f2;background:#fff;color:var(--aksen);font-weight:700;text-decoration:none;transition:background .15s,border-color .15s,transform .15s}
+.pindah .maju{background:var(--aksen);border-color:var(--aksen);color:#fff}
+.pindah a:hover{transform:translateY(-2px);border-color:var(--aksen)}
+.pindah .maju:hover{background:#1b5f9e}
+.mundur::before,.maju::after{content:"";flex:none;width:9px;height:9px;border:solid currentColor;border-width:0 0 2.5px 2.5px;rotate:45deg}
+.maju::after{rotate:-135deg}
 
 /* map */
 .map{display:flex;flex-direction:column;filter:drop-shadow(0 12px 18px rgba(64,130,186,.2))}
@@ -254,7 +254,7 @@ footer{display:flex;justify-content:space-between;gap:16px;padding-block:28px 36
   .tab-tiga .aktif{background:#d9edfc;border-color:#7fc0f2}
   .tab-tiga a::before{display:none!important}
   .tab-tiga span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
-  .pindah{gap:12px;padding-bottom:40px}.pindah a{padding:13px 15px;font-size:.98rem}
+  .pindah{gap:12px;padding-bottom:44px}.pindah a{flex:1;width:auto;max-width:190px;gap:10px}
   .kartu{padding:18px}
   .angka{gap:10px}
   .angka>div{padding:13px 11px}
