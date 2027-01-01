@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi rancangan jaringan LTE Kota Pontianak | Intan Mariska Arrofiq</title>
+<meta name="description" content="Saya merancang jaringan LTE untuk satu kota, lalu mengujinya lewat simulasi.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eff7ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulasi rancangan jaringan LTE Kota Pontianak">
+<meta property="og:description" content="Saya merancang jaringan LTE untuk satu kota, lalu mengujinya lewat simulasi.">
+<meta property="og:url" content="https://intaniska.github.io/proyek-lte.html">
+<meta property="og:image" content="https://intaniska.github.io/assets/pratinjau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://intaniska.github.io/proyek-lte.html">
+<link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css?v=2">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<header class="atas">
+  <div class="wadah atas-isi">
+    <a class="merek" href="index.html#beranda">Portofolio 2027</a>
+    <button class="tombol-menu" aria-expanded="false" aria-controls="menu"><span class="garis" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="index.html#tentang">Tentang</a>
+      <a href="index.html#proyek">Proyek</a>
+      <a href="index.html#organisasi">Organisasi</a>
+      <a href="index.html#keahlian">Keahlian</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main id="isi" data-menu="proyek">
+<div class="wadah"><a class="kembali" href="index.html#proyek">Semua proyek</a></div>
+
+<article id="lte" class="proyek rinci wadah">
+  <p class="label">Proyek 6 · Individu · Sistem Komunikasi Seluler · 2026</p>
+  <h1>Simulasi rancangan jaringan LTE Kota Pontianak</h1>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Proyek ini adalah rancangan yang diuji lewat simulasi. Saya menghitung link budget, yaitu seberapa besar sinyal boleh melemah di perjalanan, lalu mengujinya di Atoll.</p>
+      <p><strong>Hasilnya:</strong> satu menara menjangkau 1,05 km, sehingga Pontianak diperkirakan butuh 56 menara. Hasil simulasi di Atoll juga sama.</p>
+      <dl class="angka">
+        <div><dt>dB, batas sinyal melemah</dt><dd>134,46</dd></div>
+        <div><dt>jangkauan satu menara</dt><dd>1,05 km</dd></div>
+        <div><dt>perkiraan jumlah menara</dt><dd>56</dd></div>
+      </dl>
+      <h2 class="h3">Yang digunakan</h2>
+      <ul class="pil"><li>Atoll</li><li>Cost-Hata</li><li>LTE 1800 MHz</li></ul>
+    </div>
+    <div>
+      <div class="peta">
+        <figure><button class="gambar" type="button"><img src="assets/lte-awal.webp" width="1100" height="835" loading="lazy" alt="Peta sinyal rancangan awal dengan 19 menara"></button>
+          <figcaption><b>Rancangan awal</b>19 menara, jaraknya belum dihitung<strong class="abu">30,2%</strong>area dengan sinyal sesuai target</figcaption></figure>
+        <figure><button class="gambar" type="button"><img src="assets/lte-link-budget.webp" width="1100" height="844" loading="lazy" alt="Peta sinyal rancangan dengan link budget, 56 menara"></button>
+          <figcaption><b>Rancangan dengan link budget</b>56 menara, hasil link budget<strong>87,8%</strong>area dengan sinyal sesuai target</figcaption></figure>
+      </div>
+      <p class="catatan">Hasil simulasi Atoll. Hijau muda dan kuning = sinyal kuat. Biru = sinyal lemah.</p>
+    </div>
+  </div>
+</article>
+
+<nav class="pindah wadah" aria-label="Proyek lain">
+  <a class="mundur" href="proyek-jaringan.html"><small>Sebelumnya</small>Jaringan dengan jalur cadangan</a>
+  <span></span>
+</nav>
+</main>
+
+<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="index.html#kontak">Hubungi saya</a></footer>
+
+<dialog class="besar-gambar" aria-label="Gambar diperbesar"><div class="gulir"><img alt=""></div><button type="button" class="tutup">Tutup</button></dialog>
+<script src="skrip.js"></script>
+</body>
+</html>

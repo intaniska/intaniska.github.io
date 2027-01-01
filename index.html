@@ -16,7 +16,7 @@
 <link rel="canonical" href="https://intaniska.github.io/">
 <link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="gaya.css">
+<link rel="stylesheet" href="gaya.css?v=2">
 </head>
 <body>
 <a class="lewati" href="#isi">Langsung ke isi</a>
@@ -63,205 +63,36 @@
   </div>
 </section>
 
-<div id="proyek" data-menu="proyek">
-
-<nav class="daftar-proyek wadah" aria-label="Daftar proyek">
+<section id="proyek" class="proyek wadah" data-menu="proyek">
   <h2>Proyek</h2>
-  <ol>
-    <li><a href="#jalan">Kerusakan jalan dari foto</a></li>
-    <li><a href="#motor">Kerusakan motor dari suara</a></li>
-    <li><a href="#radio">BPSK, QPSK, dan radio FM</a></li>
-    <li><a href="#satelit">Kanal satelit LEO</a></li>
-    <li><a href="#jaringan">Jaringan dengan jalur cadangan</a></li>
-    <li><a href="#lte">Jaringan LTE Kota Pontianak</a></li>
+  <p class="pengantar">Enam proyek yang saya kerjakan selama kuliah, sebagian bersama tim. Klik kartunya untuk melihat proses dan hasilnya.</p>
+  <ol class="kisi-proyek">
+    <li><a class="kartu-proyek" href="proyek-jalan.html">
+      <img src="assets/kartu-jalan.webp" width="720" height="450" alt="" loading="lazy">
+      <span class="isi-kartu"><span class="nomor" aria-hidden="true">1</span><span class="judul-kartu">Kerusakan jalan dari foto</span><span class="ringkas">Kami melatih komputer mengenali tujuh jenis kerusakan jalan, mulai dari retak sampai lubang.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
+    </a></li>
+    <li><a class="kartu-proyek" href="proyek-motor.html">
+      <img src="assets/kartu-motor.webp" width="720" height="450" alt="" loading="lazy">
+      <span class="isi-kartu"><span class="nomor" aria-hidden="true">2</span><span class="judul-kartu">Kerusakan motor dari suara</span><span class="ringkas">Kami melatih komputer menebak kerusakan motor matic dari rekaman suaranya.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
+    </a></li>
+    <li><a class="kartu-proyek" href="proyek-radio.html">
+      <img src="assets/kartu-radio.webp" width="720" height="450" alt="" loading="lazy">
+      <span class="isi-kartu"><span class="nomor" aria-hidden="true">3</span><span class="judul-kartu">BPSK, QPSK, dan radio FM</span><span class="ringkas">Kami membandingkan dua cara mengirim data lewat sinyal, lalu merancang penerima radio FM.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
+    </a></li>
+    <li><a class="kartu-proyek" href="proyek-satelit.html">
+      <img src="assets/kartu-satelit.webp" width="720" height="450" alt="" loading="lazy">
+      <span class="isi-kartu"><span class="nomor" aria-hidden="true">4</span><span class="judul-kartu">Kanal satelit LEO</span><span class="ringkas">Kami membuat tiruan perjalanan sinyal satelit orbit rendah, lengkap dengan gangguannya.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
+    </a></li>
+    <li><a class="kartu-proyek" href="proyek-jaringan.html">
+      <img src="assets/kartu-jaringan.webp" width="720" height="450" alt="" loading="lazy">
+      <span class="isi-kartu"><span class="nomor" aria-hidden="true">5</span><span class="judul-kartu">Jaringan dengan jalur cadangan</span><span class="ringkas">Saya merancang jaringan yang tetap berjalan saat switch atau router dimatikan.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
+    </a></li>
+    <li><a class="kartu-proyek" href="proyek-lte.html">
+      <img src="assets/kartu-lte.webp" width="720" height="450" alt="" loading="lazy">
+      <span class="isi-kartu"><span class="nomor" aria-hidden="true">6</span><span class="judul-kartu">Jaringan LTE Kota Pontianak</span><span class="ringkas">Saya merancang jaringan LTE untuk satu kota, lalu mengujinya lewat simulasi.</span><span class="baca" aria-hidden="true">Lihat proyeknya</span></span>
+    </a></li>
   </ol>
-</nav>
-
-<article id="jalan" class="proyek wadah">
-  <p class="label">Proyek 1 · Kelompok · Aplikasi Pengolahan Sinyal · 2026</p>
-  <h2>Deteksi kerusakan jalan dengan YOLOv8s</h2>
-  <div class="dua lebar-kanan">
-    <div>
-      <p>Kamera di jalan menghasilkan ribuan foto. Lewat proyek ini, kami melatih komputer mengenali tujuh jenis kerusakan jalan dari foto tersebut, mulai dari retak sampai lubang.</p>
-      <p>Kami juga menguji tujuh skenario pengolahan citra untuk mencari tahu mana yang paling membantu model mengenali kerusakan.</p>
-      <dl class="angka">
-        <div><dt>gambar yang diolah</dt><dd>7.869</dd></div>
-        <div><dt>model YOLOv8s yang dilatih</dt><dd>34</dd></div>
-        <div><dt>jenis kerusakan jalan</dt><dd>7</dd></div>
-      </dl>
-      <h3>Yang digunakan</h3>
-      <ul class="pil"><li>Python</li><li>YOLOv8s</li><li>Google Colab</li><li>CNN</li></ul>
-    </div>
-    <figure><button class="gambar" type="button"><img src="assets/kelas-jalan.webp" width="1500" height="1037" loading="lazy" alt="Contoh foto tujuh kelas kerusakan: retak memanjang, retak melintang, retak kulit buaya, pothole, sambungan jalan, butiran halus, dan retak sambungan"></button>
-      <figcaption>Tujuh kelas kerusakan dari dataset RDD2018 dan ATTAIN</figcaption></figure>
-  </div>
-
-  <h3 class="judul-hasil">Hasilnya: komputer bisa mengenali jalan rusak</h3>
-  <ol class="langkah">
-    <li class="kartu"><h4>Kumpulkan foto</h4><p>7.869 foto jalan, dengan 13.942 kerusakan yang sudah ditandai.</p></li>
-    <li class="kartu"><h4>Jernihkan foto</h4><p>Bintik dikurangi, warna disederhanakan, kontras diratakan.</p></li>
-    <li class="kartu"><h4>Latih komputer</h4><p>Model YOLOv8s belajar menandai letak dan jenis kerusakannya.</p></li>
-  </ol>
-  <div class="dua">
-    <figure>
-      <div class="banding" style="--p:50%">
-        <img src="assets/jalan-sesudah.webp" width="654" height="603" loading="lazy" alt="Foto yang sudah diolah: tidak ada tanda yang salah">
-        <img class="sebelum" src="assets/jalan-sebelum.webp" width="654" height="603" loading="lazy" alt="Foto asli: bayangan di jalan basah ditandai kotak merah sebagai lubang">
-        <span class="tanda kiri" aria-hidden="true">Foto asli</span><span class="tanda kanan" aria-hidden="true">Setelah diolah</span>
-        <span class="pegangan" aria-hidden="true"></span>
-        <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan foto asli dan foto yang sudah diolah">
-      </div>
-      <figcaption>Geser garisnya. Di foto asli, bayangan dikira lubang. Setelah diolah, tidak salah lagi.</figcaption>
-    </figure>
-    <div class="kartu arti">
-      <h4>Apa artinya?</h4>
-      <p>Dari satu foto jalan, komputer bisa menunjukkan letak dan jenis kerusakannya. Kalau fotonya dijernihkan dulu, tebakannya sedikit lebih tepat.</p>
-      <dl class="angka polos">
-        <div><dt>nilai rata-rata model terbaik, naik dari 70,51% saat foto belum diolah</dt><dd>72,27%</dd></div>
-        <div><dt>bayangan yang salah dikira lubang setelah kontras foto diratakan</dt><dd>0</dd></div>
-      </dl>
-    </div>
-  </div>
-</article>
-
-<article id="motor" class="proyek wadah">
-  <p class="label">Proyek 2 · Kelompok · Aplikasi Pengolahan Sinyal · 2026</p>
-  <h2>Mengenali kerusakan motor dari suaranya</h2>
-  <div class="dua lebar-kanan">
-    <div>
-      <p>Mekanik berpengalaman sering bisa menebak kerusakan motor hanya dari suaranya. Di proyek ini, komputer yang dilatih melakukannya.</p>
-      <p>Rekaman suara motor matic Honda dibersihkan dari bagian yang terlalu pelan, dipotong per detik, lalu dipelajari model CNN 1D.</p>
-      <dl class="angka">
-        <div><dt>rekaman suara motor</dt><dd>50</dd></div>
-        <div><dt>percobaan dibandingkan</dt><dd>17</dd></div>
-        <div><dt>akurasi terbaik (STFT)</dt><dd>98,62%</dd></div>
-      </dl>
-      <h3>Yang digunakan</h3>
-      <ul class="pil"><li>Python</li><li>CNN 1D</li><li>STFT</li><li>Wavelet</li></ul>
-    </div>
-    <div class="kartu">
-      <table class="suara">
-        <caption class="sr">Suara tiap kondisi motor dan jumlah tebakan yang benar</caption>
-        <thead><tr><th scope="col" colspan="2">Suara tiap kondisi motor</th><th scope="col">Ditebak benar</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Normal</th><td><img src="assets/w-normal.webp" width="900" height="80" alt="" loading="lazy"></td><td>148 / 155</td></tr>
-          <tr><th scope="row">Oli</th><td><img src="assets/w-oli.webp" width="900" height="80" alt="" loading="lazy"></td><td>236 / 237</td></tr>
-          <tr><th scope="row">Vanbelt</th><td><img src="assets/w-vanbelt.webp" width="900" height="80" alt="" loading="lazy"></td><td>69 / 69</td></tr>
-          <tr><th scope="row">Piston</th><td><img src="assets/w-piston.webp" width="900" height="80" alt="" loading="lazy"></td><td>47 / 47</td></tr>
-          <tr><th scope="row">Busi</th><td><img src="assets/w-busi.webp" width="900" height="80" alt="" loading="lazy"></td><td>72 / 72</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</article>
-
-<article id="radio" class="proyek wadah">
-  <p class="label">Proyek 3 · Kelompok · Sistem Komunikasi Radio &amp; Satelit · 2026</p>
-  <h2>Simulasi BPSK dan QPSK serta penerima radio FM</h2>
-  <div class="dua lebar-kiri">
-    <div>
-      <figure><button class="gambar" type="button"><img src="assets/bpsk-qpsk.webp" width="1500" height="524" loading="lazy" alt="Titik sinyal BPSK dan QPSK pada empat tingkat noise"></button>
-        <figcaption>Titik sinyal makin menyebar ketika noise dinaikkan</figcaption></figure>
-      <h3>Simulasi digital</h3>
-      <p>Membandingkan BPSK dan QPSK, dua cara mengirim data lewat sinyal. BPSK membawa 1 bit per simbol, QPSK 2 bit. Hasilnya, QPSK mengirim lebih banyak data, tetapi lebih mudah salah saat noise bertambah.</p>
-      <dl class="angka dua-angka">
-        <div><dt>error BPSK (teori 7,87%)</dt><dd>7,68%</dd></div>
-        <div><dt>error QPSK (teori 15,87%)</dt><dd>15,8%</dd></div>
-      </dl>
-    </div>
-    <div>
-      <figure><button class="gambar" type="button"><img src="assets/radio-fm.webp" width="1400" height="1126" loading="lazy" alt="Tampilan penerima FM di GNU Radio dengan spektrum sinyal"></button>
-        <figcaption>Penerima FM saat menangkap siaran radio</figcaption></figure>
-      <h3>Penerima FM</h3>
-      <p>Merancang penerima radio dengan RTL-SDR dan mencobanya pada tiga stasiun di Surabaya.</p>
-    </div>
-  </div>
-</article>
-
-<article id="satelit" class="proyek wadah">
-  <p class="label">Proyek 4 · Sistem Komunikasi Radio &amp; Satelit · 2026</p>
-  <h2>Simulasi kanal satelit orbit rendah (LEO)</h2>
-  <div class="dua">
-    <div>
-      <figure><button class="gambar" type="button"><img src="assets/satelit.webp" width="1500" height="676" loading="lazy" alt="Sinyal dan citra yang diterima pada sudut 90, 15, dan 5 derajat"></button>
-        <figcaption>Citra yang diterima pada tiga sudut satelit</figcaption></figure>
-      <div class="kartu">
-        <h4>Kualitas sinyal, Eb/N0 dalam dB</h4>
-        <ol class="batang" aria-label="Kualitas sinyal menurut sudut elevasi satelit">
-          <li style="--t:18.4"><b>18,4</b><i></i><span>90°</span></li>
-          <li style="--t:15.9"><b>15,9</b><i></i><span>45°</span></li>
-          <li style="--t:13.8"><b>13,8</b><i></i><span>30°</span></li>
-          <li style="--t:11.7"><b>11,7</b><i></i><span>20°</span></li>
-          <li style="--t:9.1"><b>9,1</b><i></i><span>10°</span></li>
-          <li style="--t:7.7"><b>7,7</b><i></i><span>5°</span></li>
-        </ol>
-        <p class="sumbu">Sudut elevasi satelit</p>
-      </div>
-    </div>
-    <div>
-      <p>Sinyal satelit orbit rendah harus menempuh jarak jauh sambil satelitnya terus bergerak. Kelompok kami membuat tiruan perjalanan sinyal itu di GNU Radio, lengkap dengan gangguannya: pergeseran Doppler, fading, selisih clock, dan noise.</p>
-      <p><strong>Bagian saya:</strong> mengerjakan noise AWGN.</p>
-      <p>Hasilnya mendekati teori. Makin rendah posisi satelit di langit, makin rusak citra yang diterima.</p>
-      <dl class="angka">
-        <div><dt>rentang Doppler</dt><dd>±3 kHz</dd></div>
-        <div><dt>fade margin (teori 5,26)</dt><dd>5,16 dB</dd></div>
-        <div><dt>galat clock</dt><dd>≤ 0,1 ppm</dd></div>
-      </dl>
-      <h3>Yang digunakan</h3>
-      <ul class="pil"><li>GNU Radio</li><li>Python</li><li>QPSK</li></ul>
-    </div>
-  </div>
-</article>
-
-<article id="jaringan" class="proyek wadah">
-  <p class="label">Proyek 5 · Individu · Jaringan Komputer · 2026</p>
-  <h2>Jaringan yang tetap hidup saat perangkat mati</h2>
-  <div class="dua lebar-kanan">
-    <div>
-      <p>Dengan Cisco Packet Tracer saya merancang jaringan dengan jalur cadangan di setiap lapisan, lalu mematikan switch utama dan router satu per satu untuk melihat akibatnya.</p>
-      <p><strong>Hasilnya:</strong> komunikasi tetap berjalan lewat jalur lain. Uji ping antarjaringan setelah BGP dipasang juga tidak kehilangan paket (0% loss).</p>
-      <figure><button class="gambar" type="button"><img src="assets/web-server.webp" width="866" height="384" loading="lazy" alt="Halaman web server di dalam jaringan, dibuka dari salah satu komputer"></button>
-        <figcaption>Web server di dalam jaringan</figcaption></figure>
-    </div>
-    <div>
-      <figure><button class="gambar" type="button"><img src="assets/topologi.webp" width="1500" height="742" loading="lazy" alt="Topologi jaringan dengan dua switch utama, dua router, server, dan komputer"></button>
-        <figcaption>Topologi dengan dua switch utama dan dua router</figcaption></figure>
-      <ul class="tiga">
-        <li class="kartu"><h4>HSRP &amp; STP</h4><p>gateway dan jalur cadangan</p></li>
-        <li class="kartu"><h4>OSPF &amp; BGP</h4><p>pemilihan rute otomatis</p></li>
-        <li class="kartu"><h4>VLAN</h4><p>pembagian jaringan</p></li>
-      </ul>
-    </div>
-  </div>
-</article>
-
-<article id="lte" class="proyek wadah">
-  <p class="label">Proyek 6 · Individu · Sistem Komunikasi Seluler · 2026</p>
-  <h2>Simulasi rancangan jaringan LTE Kota Pontianak</h2>
-  <div class="dua lebar-kanan">
-    <div>
-      <p>Proyek ini adalah rancangan yang diuji lewat simulasi. Saya menghitung link budget, yaitu seberapa besar sinyal boleh melemah di perjalanan, lalu mengujinya di Atoll.</p>
-      <p><strong>Hasilnya:</strong> satu menara menjangkau 1,05 km, sehingga Pontianak diperkirakan butuh 56 menara. Hasil simulasi di Atoll juga sama.</p>
-      <dl class="angka">
-        <div><dt>dB, batas sinyal melemah</dt><dd>134,46</dd></div>
-        <div><dt>jangkauan satu menara</dt><dd>1,05 km</dd></div>
-        <div><dt>perkiraan jumlah menara</dt><dd>56</dd></div>
-      </dl>
-      <h3>Yang digunakan</h3>
-      <ul class="pil"><li>Atoll</li><li>Cost-Hata</li><li>LTE 1800 MHz</li></ul>
-    </div>
-    <div>
-      <div class="peta">
-        <figure><button class="gambar" type="button"><img src="assets/lte-awal.webp" width="1100" height="835" loading="lazy" alt="Peta sinyal rancangan awal dengan 19 menara"></button>
-          <figcaption><b>Rancangan awal</b>19 menara, jaraknya belum dihitung<strong class="abu">30,2%</strong>area dengan sinyal sesuai target</figcaption></figure>
-        <figure><button class="gambar" type="button"><img src="assets/lte-link-budget.webp" width="1100" height="844" loading="lazy" alt="Peta sinyal rancangan dengan link budget, 56 menara"></button>
-          <figcaption><b>Rancangan dengan link budget</b>56 menara, hasil link budget<strong>87,8%</strong>area dengan sinyal sesuai target</figcaption></figure>
-      </div>
-      <p class="catatan">Hasil simulasi Atoll. Hijau muda dan kuning = sinyal kuat. Biru = sinyal lemah.</p>
-    </div>
-  </div>
-</article>
-</div>
+</section>
 
 <div id="organisasi" data-menu="organisasi">
 <section class="proyek wadah">

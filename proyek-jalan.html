@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deteksi kerusakan jalan dengan YOLOv8s | Intan Mariska Arrofiq</title>
+<meta name="description" content="Kami melatih komputer mengenali tujuh jenis kerusakan jalan, mulai dari retak sampai lubang.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eff7ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deteksi kerusakan jalan dengan YOLOv8s">
+<meta property="og:description" content="Kami melatih komputer mengenali tujuh jenis kerusakan jalan, mulai dari retak sampai lubang.">
+<meta property="og:url" content="https://intaniska.github.io/proyek-jalan.html">
+<meta property="og:image" content="https://intaniska.github.io/assets/pratinjau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://intaniska.github.io/proyek-jalan.html">
+<link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css?v=2">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<header class="atas">
+  <div class="wadah atas-isi">
+    <a class="merek" href="index.html#beranda">Portofolio 2027</a>
+    <button class="tombol-menu" aria-expanded="false" aria-controls="menu"><span class="garis" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="index.html#tentang">Tentang</a>
+      <a href="index.html#proyek">Proyek</a>
+      <a href="index.html#organisasi">Organisasi</a>
+      <a href="index.html#keahlian">Keahlian</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main id="isi" data-menu="proyek">
+<div class="wadah"><a class="kembali" href="index.html#proyek">Semua proyek</a></div>
+
+<article id="jalan" class="proyek rinci wadah">
+  <p class="label">Proyek 1 · Kelompok · Aplikasi Pengolahan Sinyal · 2026</p>
+  <h1>Deteksi kerusakan jalan dengan YOLOv8s</h1>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Kamera di jalan menghasilkan ribuan foto. Lewat proyek ini, kami melatih komputer mengenali tujuh jenis kerusakan jalan dari foto tersebut, mulai dari retak sampai lubang.</p>
+      <p>Kami juga menguji tujuh skenario pengolahan citra untuk mencari tahu mana yang paling membantu model mengenali kerusakan.</p>
+      <dl class="angka">
+        <div><dt>gambar yang diolah</dt><dd>7.869</dd></div>
+        <div><dt>model YOLOv8s yang dilatih</dt><dd>34</dd></div>
+        <div><dt>jenis kerusakan jalan</dt><dd>7</dd></div>
+      </dl>
+      <h2 class="h3">Yang digunakan</h2>
+      <ul class="pil"><li>Python</li><li>YOLOv8s</li><li>Google Colab</li><li>CNN</li></ul>
+    </div>
+    <figure><button class="gambar" type="button"><img src="assets/kelas-jalan.webp" width="1500" height="1037" loading="lazy" alt="Contoh foto tujuh kelas kerusakan: retak memanjang, retak melintang, retak kulit buaya, pothole, sambungan jalan, butiran halus, dan retak sambungan"></button>
+      <figcaption>Tujuh kelas kerusakan dari dataset RDD2018 dan ATTAIN</figcaption></figure>
+  </div>
+
+  <h2 class="judul-hasil">Hasilnya: komputer bisa mengenali jalan rusak</h2>
+  <ol class="langkah">
+    <li class="kartu"><h3 class="h4">Kumpulkan foto</h3><p>7.869 foto jalan, dengan 13.942 kerusakan yang sudah ditandai.</p></li>
+    <li class="kartu"><h3 class="h4">Jernihkan foto</h3><p>Bintik dikurangi, warna disederhanakan, kontras diratakan.</p></li>
+    <li class="kartu"><h3 class="h4">Latih komputer</h3><p>Model YOLOv8s belajar menandai letak dan jenis kerusakannya.</p></li>
+  </ol>
+  <div class="dua">
+    <figure>
+      <div class="banding" style="--p:50%">
+        <img src="assets/jalan-sesudah.webp" width="654" height="603" loading="lazy" alt="Foto yang sudah diolah: tidak ada tanda yang salah">
+        <img class="sebelum" src="assets/jalan-sebelum.webp" width="654" height="603" loading="lazy" alt="Foto asli: bayangan di jalan basah ditandai kotak merah sebagai lubang">
+        <span class="tanda kiri" aria-hidden="true">Foto asli</span><span class="tanda kanan" aria-hidden="true">Setelah diolah</span>
+        <span class="pegangan" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membandingkan foto asli dan foto yang sudah diolah">
+      </div>
+      <figcaption>Geser garisnya. Di foto asli, bayangan dikira lubang. Setelah diolah, tidak salah lagi.</figcaption>
+    </figure>
+    <div class="kartu arti">
+      <h3 class="h4">Apa artinya?</h3>
+      <p>Dari satu foto jalan, komputer bisa menunjukkan letak dan jenis kerusakannya. Kalau fotonya dijernihkan dulu, tebakannya sedikit lebih tepat.</p>
+      <dl class="angka polos">
+        <div><dt>nilai rata-rata model terbaik, naik dari 70,51% saat foto belum diolah</dt><dd>72,27%</dd></div>
+        <div><dt>bayangan yang salah dikira lubang setelah kontras foto diratakan</dt><dd>0</dd></div>
+      </dl>
+    </div>
+  </div>
+</article>
+
+<nav class="pindah wadah" aria-label="Proyek lain">
+  <span></span>
+  <a class="maju" href="proyek-motor.html"><small>Berikutnya</small>Kerusakan motor dari suara</a>
+</nav>
+</main>
+
+<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="index.html#kontak">Hubungi saya</a></footer>
+
+<dialog class="besar-gambar" aria-label="Gambar diperbesar"><div class="gulir"><img alt=""></div><button type="button" class="tutup">Tutup</button></dialog>
+<script src="skrip.js"></script>
+</body>
+</html>

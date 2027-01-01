@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi kanal satelit orbit rendah (LEO) | Intan Mariska Arrofiq</title>
+<meta name="description" content="Kami membuat tiruan perjalanan sinyal satelit orbit rendah, lengkap dengan gangguannya.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eff7ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulasi kanal satelit orbit rendah (LEO)">
+<meta property="og:description" content="Kami membuat tiruan perjalanan sinyal satelit orbit rendah, lengkap dengan gangguannya.">
+<meta property="og:url" content="https://intaniska.github.io/proyek-satelit.html">
+<meta property="og:image" content="https://intaniska.github.io/assets/pratinjau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://intaniska.github.io/proyek-satelit.html">
+<link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css?v=2">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<header class="atas">
+  <div class="wadah atas-isi">
+    <a class="merek" href="index.html#beranda">Portofolio 2027</a>
+    <button class="tombol-menu" aria-expanded="false" aria-controls="menu"><span class="garis" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="index.html#tentang">Tentang</a>
+      <a href="index.html#proyek">Proyek</a>
+      <a href="index.html#organisasi">Organisasi</a>
+      <a href="index.html#keahlian">Keahlian</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main id="isi" data-menu="proyek">
+<div class="wadah"><a class="kembali" href="index.html#proyek">Semua proyek</a></div>
+
+<article id="satelit" class="proyek rinci wadah">
+  <p class="label">Proyek 4 · Sistem Komunikasi Radio &amp; Satelit · 2026</p>
+  <h1>Simulasi kanal satelit orbit rendah (LEO)</h1>
+  <div class="dua">
+    <div>
+      <figure><button class="gambar" type="button"><img src="assets/satelit.webp" width="1500" height="676" loading="lazy" alt="Sinyal dan citra yang diterima pada sudut 90, 15, dan 5 derajat"></button>
+        <figcaption>Citra yang diterima pada tiga sudut satelit</figcaption></figure>
+      <div class="kartu">
+        <h3 class="h4">Kualitas sinyal, Eb/N0 dalam dB</h3>
+        <ol class="batang" aria-label="Kualitas sinyal menurut sudut elevasi satelit">
+          <li style="--t:18.4"><b>18,4</b><i></i><span>90°</span></li>
+          <li style="--t:15.9"><b>15,9</b><i></i><span>45°</span></li>
+          <li style="--t:13.8"><b>13,8</b><i></i><span>30°</span></li>
+          <li style="--t:11.7"><b>11,7</b><i></i><span>20°</span></li>
+          <li style="--t:9.1"><b>9,1</b><i></i><span>10°</span></li>
+          <li style="--t:7.7"><b>7,7</b><i></i><span>5°</span></li>
+        </ol>
+        <p class="sumbu">Sudut elevasi satelit</p>
+      </div>
+    </div>
+    <div>
+      <p>Sinyal satelit orbit rendah harus menempuh jarak jauh sambil satelitnya terus bergerak. Kelompok kami membuat tiruan perjalanan sinyal itu di GNU Radio, lengkap dengan gangguannya: pergeseran Doppler, fading, selisih clock, dan noise.</p>
+      <p><strong>Bagian saya:</strong> mengerjakan noise AWGN.</p>
+      <p>Hasilnya mendekati teori. Makin rendah posisi satelit di langit, makin rusak citra yang diterima.</p>
+      <dl class="angka">
+        <div><dt>rentang Doppler</dt><dd>±3 kHz</dd></div>
+        <div><dt>fade margin (teori 5,26)</dt><dd>5,16 dB</dd></div>
+        <div><dt>galat clock</dt><dd>≤ 0,1 ppm</dd></div>
+      </dl>
+      <h2 class="h3">Yang digunakan</h2>
+      <ul class="pil"><li>GNU Radio</li><li>Python</li><li>QPSK</li></ul>
+    </div>
+  </div>
+</article>
+
+<nav class="pindah wadah" aria-label="Proyek lain">
+  <a class="mundur" href="proyek-radio.html"><small>Sebelumnya</small>BPSK, QPSK, dan radio FM</a>
+  <a class="maju" href="proyek-jaringan.html"><small>Berikutnya</small>Jaringan dengan jalur cadangan</a>
+</nav>
+</main>
+
+<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="index.html#kontak">Hubungi saya</a></footer>
+
+<dialog class="besar-gambar" aria-label="Gambar diperbesar"><div class="gulir"><img alt=""></div><button type="button" class="tutup">Tutup</button></dialog>
+<script src="skrip.js"></script>
+</body>
+</html>

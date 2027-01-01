@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaringan yang tetap hidup saat perangkat mati | Intan Mariska Arrofiq</title>
+<meta name="description" content="Saya merancang jaringan yang tetap berjalan saat switch atau router dimatikan.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eff7ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jaringan yang tetap hidup saat perangkat mati">
+<meta property="og:description" content="Saya merancang jaringan yang tetap berjalan saat switch atau router dimatikan.">
+<meta property="og:url" content="https://intaniska.github.io/proyek-jaringan.html">
+<meta property="og:image" content="https://intaniska.github.io/assets/pratinjau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://intaniska.github.io/proyek-jaringan.html">
+<link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/poppins-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css?v=2">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+
+<header class="atas">
+  <div class="wadah atas-isi">
+    <a class="merek" href="index.html#beranda">Portofolio 2027</a>
+    <button class="tombol-menu" aria-expanded="false" aria-controls="menu"><span class="garis" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="index.html#tentang">Tentang</a>
+      <a href="index.html#proyek">Proyek</a>
+      <a href="index.html#organisasi">Organisasi</a>
+      <a href="index.html#keahlian">Keahlian</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main id="isi" data-menu="proyek">
+<div class="wadah"><a class="kembali" href="index.html#proyek">Semua proyek</a></div>
+
+<article id="jaringan" class="proyek rinci wadah">
+  <p class="label">Proyek 5 · Individu · Jaringan Komputer · 2026</p>
+  <h1>Jaringan yang tetap hidup saat perangkat mati</h1>
+  <div class="dua lebar-kanan">
+    <div>
+      <p>Dengan Cisco Packet Tracer saya merancang jaringan dengan jalur cadangan di setiap lapisan, lalu mematikan switch utama dan router satu per satu untuk melihat akibatnya.</p>
+      <p><strong>Hasilnya:</strong> komunikasi tetap berjalan lewat jalur lain. Uji ping antarjaringan setelah BGP dipasang juga tidak kehilangan paket (0% loss).</p>
+      <figure><button class="gambar" type="button"><img src="assets/web-server.webp" width="866" height="384" loading="lazy" alt="Halaman web server di dalam jaringan, dibuka dari salah satu komputer"></button>
+        <figcaption>Web server di dalam jaringan</figcaption></figure>
+    </div>
+    <div>
+      <figure><button class="gambar" type="button"><img src="assets/topologi.webp" width="1500" height="742" loading="lazy" alt="Topologi jaringan dengan dua switch utama, dua router, server, dan komputer"></button>
+        <figcaption>Topologi dengan dua switch utama dan dua router</figcaption></figure>
+      <ul class="tiga">
+        <li class="kartu"><h3 class="h4">HSRP &amp; STP</h3><p>gateway dan jalur cadangan</p></li>
+        <li class="kartu"><h3 class="h4">OSPF &amp; BGP</h3><p>pemilihan rute otomatis</p></li>
+        <li class="kartu"><h3 class="h4">VLAN</h3><p>pembagian jaringan</p></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<nav class="pindah wadah" aria-label="Proyek lain">
+  <a class="mundur" href="proyek-satelit.html"><small>Sebelumnya</small>Kanal satelit LEO</a>
+  <a class="maju" href="proyek-lte.html"><small>Berikutnya</small>Jaringan LTE Kota Pontianak</a>
+</nav>
+</main>
+
+<footer class="wadah"><p>Intan Mariska Arrofiq, 2027</p><a href="index.html#kontak">Hubungi saya</a></footer>
+
+<dialog class="besar-gambar" aria-label="Gambar diperbesar"><div class="gulir"><img alt=""></div><button type="button" class="tutup">Tutup</button></dialog>
+<script src="skrip.js"></script>
+</body>
+</html>
