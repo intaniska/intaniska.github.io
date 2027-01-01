@@ -73,6 +73,10 @@ p+p{margin-top:14px}
 .lebar-kiri{grid-template-columns:1.25fr 1fr}
 .dua>*{min-width:0}
 
+.dua.sekolah{align-items:stretch}
+.sekolah .kartu{display:flex;flex-direction:column}
+.sekolah .kartu>p:last-child{margin-top:auto}
+
 /* proyek */
 .proyek{padding-block:56px}
 .proyek>:is(h1,h2){margin-bottom:28px;max-width:24em}
